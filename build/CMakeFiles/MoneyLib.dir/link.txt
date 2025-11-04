@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libMoneyLib.a CMakeFiles/MoneyLib.dir/src/Money.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libMoneyLib.a

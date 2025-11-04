@@ -1,0 +1,22 @@
+cmake_minimum_required(VERSION 3.15)
+project(Money LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+include_directories(include)
+
+add_library(MoneyLib src/Money.cpp)
+
+include(FetchContent)
+FetchContent_Declare(
+    googletest
+    URL https://github.com/google/googletest/archive/refs/heads/main.zip
+)
+FetchContent_MakeAvailable(googletest)
+
+add_executable(MoneyTests tests/test_money.cpp)
+target_link_libraries(MoneyTests PRIVATE MoneyLib gtest gtest_main)
+
+enable_testing()
+add_test(NAME MoneyTests COMMAND MoneyTests)

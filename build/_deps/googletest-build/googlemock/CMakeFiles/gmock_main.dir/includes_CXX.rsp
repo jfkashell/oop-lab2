@@ -1,0 +1,1 @@
+-isystem "C:/projects/OOP-lab-2/include" -isystem "C:/projects/OOP-lab-2/build/_deps/googletest-src/googlemock/include" -isystem "C:/projects/OOP-lab-2/build/_deps/googletest-src/googlemock" -isystem "C:/projects/OOP-lab-2/build/_deps/googletest-src/googletest/include" -isystem "C:/projects/OOP-lab-2/build/_deps/googletest-src/googletest"

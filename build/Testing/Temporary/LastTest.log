@@ -1,0 +1,33 @@
+Start testing: Nov 04 12:38 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/1 Testing: MoneyTests
+1/1 Test: MoneyTests
+Command: "C:/projects/OOP-lab-2/build/MoneyTests.exe"
+Directory: C:/projects/OOP-lab-2/build
+"MoneyTests" start time: Nov 04 12:38 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from C:\projects\OOP-lab-2\build\_deps\googletest-src\googletest\src\gtest_main.cc
+[==========] Running 3 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 3 tests from MoneyTest
+[ RUN      ] MoneyTest.Addition
+[       OK ] MoneyTest.Addition (0 ms)
+[ RUN      ] MoneyTest.Subtraction
+[       OK ] MoneyTest.Subtraction (0 ms)
+[ RUN      ] MoneyTest.Comparison
+[       OK ] MoneyTest.Comparison (0 ms)
+[----------] 3 tests from MoneyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 3 tests from 1 test suite ran. (0 ms total)
+[  PASSED  ] 3 tests.
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"MoneyTests" end time: Nov 04 12:38 RTZ 2 (çèìà)
+"MoneyTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 04 12:38 RTZ 2 (çèìà)
